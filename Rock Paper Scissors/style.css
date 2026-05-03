@@ -1,0 +1,28 @@
+*{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.Btn{
+    width: 135px;
+    height: 135px;
+    font-size: 100px;
+    border-radius: 15px;
+    background-color:rgb(136, 163, 232) ;
+}
+body{
+    margin: 0;
+    height:100vh;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    
+
+}
+.container{
+    display: flex;
+    gap: 10px;
+
+    border: 4px solid black;
+    padding: 20px;
+    border-radius: 20px;
+}
